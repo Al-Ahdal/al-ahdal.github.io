@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 500">
+  <title>CareTech — Healthcare software illustration</title>
+  <defs>
+    <linearGradient id="wash" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f6fbff"/><stop offset="1" stop-color="#b3ece8"/></linearGradient>
+    <linearGradient id="tile" x2="1" y2="1"><stop stop-color="#0989ac"/><stop offset="1" stop-color="#0dbba1"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="2" fill="#00738c" opacity=".18"/></pattern>
+    <filter id="shadow" x="-35%" y="-35%" width="180%" height="190%"><feDropShadow dx="3" dy="20" stdDeviation="17" flood-color="#095c7b" flood-opacity=".18"/></filter>
+  </defs>
+  <rect width="1080" height="500" fill="url(#wash)"/>
+  <circle cx="847" cy="238" r="335" fill="url(#dots)"/>
+  <g stroke="white" fill="none" stroke-width="2" opacity=".72"><circle cx="814" cy="255" r="225"/><circle cx="814" cy="255" r="260"/></g>
+  <g font-family="Arial,sans-serif" fill="#083960"><text x="75" y="185" font-size="29" font-weight="bold" letter-spacing="7">DENTECH</text>
+  <text x="70" y="289" font-size="95" font-weight="bold" letter-spacing="-5">Care<tspan fill="#007e82">Tech</tspan></text>
+  <rect x="77" y="333" width="120" height="8" rx="4" fill="url(#tile)"/></g>
+  <g filter="url(#shadow)" transform="rotate(-8 790 250)">
+    <rect x="602" y="93" width="359" height="315" rx="44" fill="white"/>
+    <path d="M602 192v-55a44 44 0 0 1 44-44h271a44 44 0 0 1 44 44v55Z" fill="#104b72"/>
+    <path d="M683 72v57m197-57v57" stroke="#109e9e" stroke-width="27" stroke-linecap="round"/>
+    <path d="M662 246h176m-176 52h116m-116 52h88" stroke="#c8e9ee" stroke-width="19" stroke-linecap="round"/>
+  </g>
+  <g filter="url(#shadow)"><rect x="810" y="248" width="186" height="186" rx="50" fill="url(#tile)"/>
+    <path d="M903 294v94m-47-47h94" stroke="white" stroke-width="34" stroke-linecap="round"/>
+  </g>
+</svg>

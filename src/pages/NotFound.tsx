@@ -1,24 +1,3 @@
-import { useLocation } from "react-router-dom";
-import { useEffect } from "react";
-
-const NotFound = () => {
-  const location = useLocation();
-
-  useEffect(() => {
-    console.error("404 Error: User attempted to access non-existent route:", location.pathname);
-  }, [location.pathname]);
-
-  return (
-    <div className="flex min-h-screen items-center justify-center bg-muted">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">404</h1>
-        <p className="mb-4 text-xl text-muted-foreground">Oops! Page not found</p>
-        <a href="/" className="text-primary underline hover:text-primary/90">
-          Return to Home
-        </a>
-      </div>
-    </div>
-  );
-};
-
-export default NotFound;
+export default function NotFound() {
+  return <main style={{minHeight:'100vh',display:'grid',placeItems:'center',padding:'24px',fontFamily:'Arial,sans-serif',background:'#f7f8f6',color:'#132d2b'}}><div><h1 style={{fontSize:'2rem'}}>Page not found / الصفحة غير موجودة</h1><p>The page may have moved. / قد تكون الصفحة انتقلت إلى مكان آخر.</p><a style={{color:'#126a5c',textDecoration:'underline'}} href={import.meta.env.BASE_URL}>Return to portfolio / العودة إلى الموقع</a></div></main>;
+}

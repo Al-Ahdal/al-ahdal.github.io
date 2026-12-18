@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: ['main']
+    branches: ['main', 'portfolio-redesign']
   workflow_dispatch:
 
 permissions:
@@ -24,12 +24,23 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
 
       - name: Install dependencies
-        run: npm install
+        run: npm ci
+
+      - name: Resolve base path
+        id: base
+        run: |
+          if [ "${{ github.repository }}" = "Al-Ahdal/al-ahdal.github.io" ]; then
+            echo "path=/" >> "$GITHUB_OUTPUT"
+          else
+            echo "path=/${{ github.event.repository.name }}/" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Build
+        env:
+          BASE: ${{ steps.base.outputs.path }}
         run: npm run build
 
       - name: Setup Pages
